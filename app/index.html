@@ -12,7 +12,7 @@
 .topbar{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#0e131d;border-bottom:1px solid var(--border);z-index:50}.topbar-break{display:none}.brand{font-weight:750;letter-spacing:.2px;margin-right:12px}.project-name{min-width:180px;max-width:360px;background:transparent;border:1px solid transparent;color:var(--text);padding:7px 9px;border-radius:7px}.project-name:focus{outline:none;border-color:var(--border);background:var(--panel)}.spacer{flex:1}
 .btn{border:1px solid var(--border);background:var(--panel2);color:var(--text);border-radius:7px;padding:7px 10px;cursor:pointer}.btn:hover{background:#1b2331;border-color:#3a465b}.btn.accent{border-color:#496b9f;background:#203149}.btn.active{background:#2b4260;border-color:#5a84b8}.btn.danger{color:#ffdce0;border-color:#6a3340}.iconbtn{width:34px;height:34px;padding:0}.kbd{font-size:11px;color:var(--muted);padding:2px 6px;border:1px solid var(--border);border-radius:5px;background:#0b0f16}
 .workspace{--sidebar-width:235px;--inspector-width:290px;position:relative;display:grid;grid-template-columns:var(--sidebar-width) 1fr var(--inspector-width);min-height:0}.sidebar,.inspector{background:var(--panel);min-height:0;overflow:auto}.sidebar{grid-column:1;border-right:1px solid var(--border);padding:14px}.inspector{grid-column:3;border-left:1px solid var(--border);padding:14px}.section-title{font-size:11px;text-transform:uppercase;letter-spacing:.11em;color:var(--muted);margin:8px 0 9px}.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.tool-grid .btn{min-height:40px}.stack{display:flex;flex-direction:column;gap:8px}.checkrow{display:flex;align-items:center;gap:8px;color:#d4dcec;font-size:14px;padding:4px 0}.checkrow input{accent-color:var(--accent)}
-.canvas-wrap{grid-column:2;position:relative;overflow:hidden;background:#d8dee7}.canvas{position:absolute;inset:0;overflow:hidden;cursor:grab;touch-action:none}.canvas.dragging{cursor:grabbing}.scene{position:absolute;left:0;top:0;transform-origin:0 0}.grid-bg{position:absolute;left:-50000px;top:-50000px;width:100000px;height:100000px;background-image:linear-gradient(to right,rgba(55,70,90,.22) 1px,transparent 1px),linear-gradient(to bottom,rgba(55,70,90,.22) 1px,transparent 1px);background-size:32px 32px;pointer-events:none}.grid-bg.hidden{display:none}.edges{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}.edge-hit{pointer-events:stroke;stroke:transparent;stroke-width:20;cursor:pointer}.edge-line{pointer-events:none;stroke:#8fa1bb;stroke-width:2.8;marker-end:url(#arrow)}.edge-group.dimmed .edge-line{opacity:.25}.edge-group.dimmed .edge-hit{opacity:.25}.edge-group.focused .edge-line{stroke:#9fc3ff;stroke-width:4;opacity:1}.edge-group.focused .edge-hit{stroke-width:26}.edges.has-focus .edge-group:not(.focused):not(.dimmed){opacity:.18}.edge-handle{pointer-events:all;fill:#0c1119;stroke:#9fc3ff;stroke-width:2;cursor:grab;touch-action:none}.edge-handle:hover{fill:#9fc3ff;stroke:#e2efff}.edge-handle:active{cursor:grabbing}.node{position:absolute;width:256px;min-height:160px;background:var(--node);color:#1d2430;border:2px solid var(--node-border);box-shadow:0 8px 22px rgba(0,0,0,.28);border-radius:2px;user-select:none;touch-action:none}.node.selected{outline:3px solid rgba(116,185,255,.95);outline-offset:4px;box-shadow:0 0 0 4px rgba(116,185,255,.25),0 10px 28px rgba(0,0,0,.32);animation:selectedPulse 1.6s ease-in-out infinite}.node.connecting{outline:3px dashed #a78bfa;outline-offset:3px}@keyframes selectedPulse{0%{box-shadow:0 0 0 4px rgba(116,185,255,.18),0 10px 28px rgba(0,0,0,.32)}50%{box-shadow:0 0 0 6px rgba(116,185,255,.32),0 12px 34px rgba(0,0,0,.36)}100%{box-shadow:0 0 0 4px rgba(116,185,255,.18),0 10px 28px rgba(0,0,0,.32)}}.node-head{display:grid;grid-template-columns:1fr 1.6fr;min-height:52px}.node-head>div,.node-row>div{padding:8px 10px;border-right:1px solid #718296;border-bottom:1px solid #718296}.node-head>div:last-child,.node-row>div:last-child{border-right:0}.node-head .label{font-size:12px;text-transform:uppercase;color:#4c5563;letter-spacing:.04em}.node-head .value{font-weight:650;word-break:break-word}.node-body{display:grid;grid-template-columns:1fr 1fr 1fr}.node-body .cell{padding:10px 10px;border-right:1px solid #718296}.node-body .cell:last-child{border-right:0}.node-body small{display:block;text-transform:uppercase;color:#596678;font-size:9px;letter-spacing:.08em}.node-body strong{font-size:22px;line-height:1.15}.node-corners{position:absolute;inset:0;pointer-events:none}.corner{position:absolute;font-size:12px;font-style:italic;z-index:2;font-size:14px;font-style:normal;font-weight:800;line-height:1;letter-spacing:.01em;color:#172231;white-space:nowrap;background:#f8fbff;border:1px solid #7a899b;border-radius:5px;padding:3px 6px;box-shadow:0 2px 5px rgba(20,32,48,.18)}.corner.tl{left:-5px;top:-34px}.corner.tr{right:-5px;top:-34px}.corner.bl{left:-5px;bottom:-34px}.corner.br{right:-5px;bottom:-34px}
+.canvas-wrap{grid-column:2;position:relative;overflow:hidden;background:#d8dee7}.canvas{position:absolute;inset:0;overflow:hidden;cursor:grab;touch-action:none}.canvas.dragging{cursor:grabbing}.scene{position:absolute;left:0;top:0;transform-origin:0 0}.grid-bg{position:absolute;left:-50000px;top:-50000px;width:100000px;height:100000px;background-image:linear-gradient(to right,rgba(55,70,90,.22) 1px,transparent 1px),linear-gradient(to bottom,rgba(55,70,90,.22) 1px,transparent 1px);background-size:32px 32px;pointer-events:none}.grid-bg.hidden{display:none}.edges{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}.edge-hit{pointer-events:stroke;stroke:transparent;stroke-width:20;cursor:pointer}.edge-line{pointer-events:none;stroke:#8fa1bb;stroke-width:2.8;marker-end:url(#arrow)}.edge-group.dimmed .edge-line{opacity:.25}.edge-group.dimmed .edge-hit{opacity:.25}.edge-group.focused .edge-line{stroke:#9fc3ff;stroke-width:4;opacity:1}.edge-group.focused .edge-hit{stroke-width:26}.edges.has-focus .edge-group:not(.focused):not(.dimmed){opacity:.18}.edges.show-critical-path .edge-group.critical-path .edge-line{stroke:#d04d32;stroke-width:5}.edges.show-critical-path .edge-group.critical-path .edge-hit{stroke-width:26}.node.critical-path-node{border:4px solid #d04d32;box-shadow:0 0 0 3px rgba(208,77,50,.25),0 8px 22px rgba(0,0,0,.28)}.node.critical-path-node:after{content:'CRITICAL';position:absolute;right:5px;top:-25px;background:#d04d32;color:#fff;font-size:10px;font-weight:800;letter-spacing:.06em;padding:3px 6px;border-radius:4px}.edge-handle{pointer-events:all;fill:#0c1119;stroke:#9fc3ff;stroke-width:2;cursor:grab;touch-action:none}.edge-handle:hover{fill:#9fc3ff;stroke:#e2efff}.edge-handle:active{cursor:grabbing}.node{position:absolute;width:256px;min-height:160px;background:var(--node);color:#1d2430;border:2px solid var(--node-border);box-shadow:0 8px 22px rgba(0,0,0,.28);border-radius:2px;user-select:none;touch-action:none}.node.selected{outline:3px solid rgba(116,185,255,.95);outline-offset:4px;box-shadow:0 0 0 4px rgba(116,185,255,.25),0 10px 28px rgba(0,0,0,.32);animation:selectedPulse 1.6s ease-in-out infinite}.node.connecting{outline:3px dashed #a78bfa;outline-offset:3px}@keyframes selectedPulse{0%{box-shadow:0 0 0 4px rgba(116,185,255,.18),0 10px 28px rgba(0,0,0,.32)}50%{box-shadow:0 0 0 6px rgba(116,185,255,.32),0 12px 34px rgba(0,0,0,.36)}100%{box-shadow:0 0 0 4px rgba(116,185,255,.18),0 10px 28px rgba(0,0,0,.32)}}.node-head{display:grid;grid-template-columns:1fr 1.6fr;min-height:52px}.node-head>div,.node-row>div{padding:8px 10px;border-right:1px solid #718296;border-bottom:1px solid #718296}.node-head>div:last-child,.node-row>div:last-child{border-right:0}.node-head .label{font-size:12px;text-transform:uppercase;color:#4c5563;letter-spacing:.04em}.node-head .value{font-weight:650;word-break:break-word}.node-body{display:grid;grid-template-columns:1fr 1fr 1fr}.node-body .cell{padding:10px 10px;border-right:1px solid #718296}.node-body .cell:last-child{border-right:0}.node-body small{display:block;text-transform:uppercase;color:#596678;font-size:9px;letter-spacing:.08em}.node-body strong{font-size:22px;line-height:1.15}.node-corners{position:absolute;inset:0;pointer-events:none}.corner{position:absolute;font-size:12px;font-style:italic;z-index:2;font-size:14px;font-style:normal;font-weight:800;line-height:1;letter-spacing:.01em;color:#172231;white-space:nowrap;background:#f8fbff;border:1px solid #7a899b;border-radius:5px;padding:3px 6px;box-shadow:0 2px 5px rgba(20,32,48,.18)}.corner.tl{left:-5px;top:-34px}.corner.tr{right:-5px;top:-34px}.corner.bl{left:-5px;bottom:-34px}.corner.br{right:-5px;bottom:-34px}
 .inspector h3{margin:0 0 12px;font-size:16px}.field{margin-bottom:9px}.field label{display:block;color:var(--muted);font-size:11px;margin-bottom:4px;text-transform:uppercase;letter-spacing:.06em}.field input,.field textarea{width:100%;background:#0c1119;border:1px solid var(--border);color:var(--text);border-radius:6px;padding:8px 9px}.field input:focus,.field textarea:focus{outline:2px solid rgba(116,185,255,.25);border-color:#4d6f9e}.inspector .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}.empty{color:var(--muted);font-size:13px;line-height:1.55}.edge-list{display:flex;flex-direction:column;gap:6px;margin-top:8px}.edge-item{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:7px 8px;background:#0c1119;border:1px solid var(--border);border-radius:6px;font-size:12px}.edge-item button{padding:3px 7px}
 .status{position:absolute;left:12px;bottom:12px;display:flex;gap:8px;align-items:center;z-index:10}.badge{background:rgba(14,19,29,.88);border:1px solid var(--border);color:#c8d2e3;padding:5px 8px;border-radius:6px;font-size:11px;backdrop-filter:blur(7px)}.export-menu{position:relative;display:inline-block}.export-options{position:absolute;right:0;top:calc(100% + 6px);display:flex;flex-direction:column;gap:6px;min-width:178px;padding:8px;background:#101620;border:1px solid var(--border);border-radius:9px;box-shadow:0 16px 44px rgba(0,0,0,.45);z-index:120}.export-options[hidden]{display:none}.export-options .btn{justify-content:flex-start;text-align:left}.workspace.sidebar-collapsed{--sidebar-width:0}.workspace.inspector-collapsed{--inspector-width:0}.workspace.sidebar-collapsed .sidebar,.workspace.inspector-collapsed .inspector{display:none}.selection-summary{background:#1b2536;border:1px solid #3a4a63;color:#cdd9ec;border-radius:7px;padding:8px 10px;font-size:12px;line-height:1.4;margin-bottom:10px}.marquee{position:absolute;border:1px solid rgba(116,185,255,.9);background:rgba(116,185,255,.16);pointer-events:none;z-index:6}
 .dialog{position:fixed;inset:0;background:rgba(0,0,0,.62);display:none;align-items:center;justify-content:center;z-index:100}.dialog.open{display:flex}.modal{width:min(660px,92vw);max-height:84vh;overflow:auto;background:#101620;border:1px solid var(--border);border-radius:11px;padding:18px;box-shadow:0 22px 80px rgba(0,0,0,.5)}.modal h2{margin:0 0 6px}.modal p{margin:0 0 14px;color:var(--muted)}
@@ -65,6 +65,8 @@
       <div class="stack">
         <label class="checkrow"><input id="gridToggle" type="checkbox" checked> Grid</label>
         <label class="checkrow"><input id="snapToggle" type="checkbox" checked> Snap to grid</label>
+        <button class="btn" id="criticalPathToggle" aria-pressed="false" title="Mark nodes with a manually entered total float (GP) of zero and connections between them">Mark critical path</button>
+        <div class="empty">Uses manually entered GP = 0 values. No schedule is calculated.</div>
         <button class="btn" id="minifyBtn">Minify <span class="kbd">M</span></button>
       </div>
       <div class="section-title">Canvas</div>
@@ -83,7 +85,7 @@
         <div class="scene" id="scene">
           <div class="grid-bg" id="gridBg"></div>
           <svg class="edges" id="edgesSvg" width="5000" height="5000" viewBox="0 0 5000 5000" aria-hidden="true">
-            <defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#8fa1bb"></path></marker><marker id="arrowFocus" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#9fc3ff"></path></marker></defs>
+            <defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#8fa1bb"></path></marker><marker id="arrowFocus" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#9fc3ff"></path></marker><marker id="arrowCritical" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#d04d32"></path></marker></defs>
           </svg>
         </div>
         <div class="marquee" id="marquee" hidden></div>
@@ -191,7 +193,7 @@
   const MIN_ZOOM = 0.01;
   const MAX_ZOOM = 2.5;
   const MAX_CANVAS_DIMENSION = 8192;
-  const state = { name: 'Untitled Project', nodes: [], edges: [], selected: null, selectedNodes: [], selectedEdge: null, hoveredEdgeId: null, hoveredNodeId: null, connectMode: false, connectFrom: null, grid: true, snap: true, minified: false, zoom: 1, panX: 80, panY: 80 };
+  const state = { name: 'Untitled Project', nodes: [], edges: [], selected: null, selectedNodes: [], selectedEdge: null, hoveredEdgeId: null, hoveredNodeId: null, connectMode: false, criticalPath: false, connectFrom: null, grid: true, snap: true, minified: false, zoom: 1, panX: 80, panY: 80 };
   const history = { undo: [], redo: [] };
   let saveTimer=null, saveInFlight=Promise.resolve(), initializing=true;
   function scheduleSave(){ if(initializing)return; $('saveStatus').textContent='Saving…'; clearTimeout(saveTimer); saveTimer=setTimeout(()=>{void saveNow().catch(()=>{});},180); }
@@ -251,6 +253,8 @@
   function applyTransform(){ scene.style.transform=`translate(${state.panX}px,${state.panY}px) scale(${state.zoom})`; updateGrid(); $('zoomBadge').textContent=Math.round(state.zoom*100)+' %'; $('modeBadge').textContent=state.minified?'Minified':'Normal'; const selectedCount=selectedNodeIds().length; const selectedNode=nodeById(state.selected); $('selectionBadge').textContent=selectedCount>1?selectedCount+' nodes selected':(selectedNode?'Node '+(selectedNode.data.id||''):(state.selectedEdge?'Connection':'No selection')); }
   function snap(v){ return state.snap&&state.grid ? Math.round(v/GRID_SIZE)*GRID_SIZE : v; }
   function nodeById(id){ return state.nodes.find(n=>n.id===id); }
+  function isCriticalNode(node){ return Number.isFinite(Number(node?.data?.GP)) && String(node.data.GP).trim()!=='' && Number(node.data.GP)===0; }
+  function toggleCriticalPath(){ state.criticalPath=!state.criticalPath; const button=$('criticalPathToggle'); button.classList.toggle('active',state.criticalPath); button.setAttribute('aria-pressed',String(state.criticalPath)); render(); }
   function selectedNodeIds(){ return state.selectedNodes.filter(id=>Boolean(nodeById(id))); }
   function isNodeSelected(id){ return state.selectedNodes.includes(id); }
   function clearSelection(){ state.selected=null; state.selectedNodes=[]; state.selectedEdge=null; }
@@ -420,7 +424,7 @@
     scene.querySelectorAll('.node').forEach(e=>e.remove());
     for(const n of state.nodes){
       const isConnectionSource=state.connectMode&&isNodeSelected(n.id);
-      const el=document.createElement('div'); el.className='node'+(isNodeSelected(n.id)?' selected ':'')+((state.connectFrom===n.id||isConnectionSource)?' connecting':''); el.dataset.nodeId=n.id; el.tabIndex=0; el.setAttribute('role','button'); el.setAttribute('aria-label',`Knoten ${n.data.id}: ${n.data.task}`); el.style.left=n.x+'px'; el.style.top=n.y+'px';
+      const el=document.createElement('div'); el.className='node'+(isNodeSelected(n.id)?' selected ':'')+((state.connectFrom===n.id||isConnectionSource)?' connecting':'')+(state.criticalPath&&isCriticalNode(n)?' critical-path-node':''); el.dataset.nodeId=n.id; el.tabIndex=0; el.setAttribute('role','button'); el.setAttribute('aria-label',`Node ${n.data.id}: ${n.data.task}${state.criticalPath&&isCriticalNode(n)?', on critical path':''}`); el.style.left=n.x+'px'; el.style.top=n.y+'px';
       const d=n.data;
       el.innerHTML=`<div class="node-corners"><div class="corner tl">${escapeHtml(d.FAZ)}</div><div class="corner tr">${escapeHtml(d.FEZ)}</div><div class="corner bl">${escapeHtml(d.SAZ)}</div><div class="corner br">${escapeHtml(d.SEZ)}</div></div><div class="node-head"><div><div class="label">ID</div><div class="value">${escapeHtml(d.id)}</div></div><div><div class="label">Vorgang</div><div class="value">${escapeHtml(d.task)}</div></div></div><div class="node-body"><div class="cell"><small>Dauer</small><strong>${escapeHtml(d.duration)}</strong></div><div class="cell"><small>FP</small><strong>${escapeHtml(d.FP)}</strong></div><div class="cell"><small>GP</small><strong>${escapeHtml(d.GP)}</strong></div></div>`;
       scene.appendChild(el); attachNodeEvents(el,n.id);
@@ -553,6 +557,7 @@
       const pathData=edgeCurvePath(route,edge);
       const group=document.createElementNS('http://www.w3.org/2000/svg','g');
       group.classList.add('edge-group');
+      if(state.criticalPath&&isCriticalNode(nodeById(edge.from))&&isCriticalNode(nodeById(edge.to))) group.classList.add('critical-path');
       group.dataset.edgeId=edge.id;
       const hit=document.createElementNS('http://www.w3.org/2000/svg','path');
       hit.setAttribute('d',pathData);
@@ -599,6 +604,7 @@
       group.addEventListener('pointerenter',()=>{ if(state.hoveredEdgeId===edge.id)return; state.hoveredEdgeId=edge.id; updateEdgeHighlights(); });
       group.addEventListener('pointerleave',()=>{ if(state.hoveredEdgeId!==edge.id)return; state.hoveredEdgeId=null; updateEdgeHighlights(); });
     }
+    edgesSvg.classList.toggle('show-critical-path',state.criticalPath);
     updateEdgeHighlights();
   }
   function selectEdge(id){
@@ -615,13 +621,14 @@
     edgesSvg.querySelectorAll('.edge-group').forEach(group=>{
       const edge=state.edges.find(item=>item.id===group.dataset.edgeId);
       const connectedToFocusNode=Boolean(edge && (focusNodeIds.has(edge.from)||focusNodeIds.has(edge.to)));
-      const focused=Boolean(focusEdgeId===group.dataset.edgeId || connectedToFocusNode);
+      const criticalPathEdge=Boolean(state.criticalPath&&edge&&isCriticalNode(nodeById(edge.from))&&isCriticalNode(nodeById(edge.to)));
+      const focused=Boolean(focusEdgeId===group.dataset.edgeId || connectedToFocusNode || criticalPathEdge);
       const dimmed=Boolean((focusNodeIds.size||focusEdgeId) && !focused);
       group.classList.toggle('focused',focused);
       group.classList.toggle('dimmed',dimmed);
       if(focused) hasFocusedEdge=true;
       const line=group.querySelector('.edge-line');
-      if(line) line.setAttribute('marker-end',focused?'url(#arrowFocus)':'url(#arrow)');
+      if(line) line.setAttribute('marker-end',group.classList.contains('critical-path')?'url(#arrowCritical)':(focused?'url(#arrowFocus)':'url(#arrow)'));
     });
     edgesSvg.classList.toggle('has-focus',hasFocusedEdge);
   }
@@ -769,6 +776,7 @@
     });
   }
   ['fId','fTask','fDuration','fFAZ','fFEZ','fSAZ','fSEZ','fFP','fGP'].forEach((id,i)=>bindField(id,['id','task','duration','FAZ','FEZ','SAZ','SEZ','FP','GP'][i]));
+  $('fGP').addEventListener('input',()=>{ if(state.criticalPath) render(); });
   function focusFirstField(){ $('fTask').focus(); $('fTask').select(); }
 
   async function downloadBlob(blob,name){
@@ -850,6 +858,12 @@
     marker.appendChild(arrowPath);
     const defs=document.createElementNS('http://www.w3.org/2000/svg','defs');
     defs.appendChild(marker);
+    if(state.criticalPath){
+      const criticalMarker=marker.cloneNode(true);
+      criticalMarker.setAttribute('id','exportCriticalArrow');
+      criticalMarker.querySelector('path').setAttribute('fill','#d04d32');
+      defs.appendChild(criticalMarker);
+    }
     svg.appendChild(defs);
     const edgeGroup=document.createElementNS('http://www.w3.org/2000/svg','g');
     const edgeRoutes=NetzplanerEdgeRouting.computeEdgeRoutes({
@@ -865,11 +879,12 @@
       const pathElement=document.createElementNS('http://www.w3.org/2000/svg','path');
       pathElement.setAttribute('d',edgeCurvePath(route,edge));
       pathElement.setAttribute('fill','none');
-      pathElement.setAttribute('stroke','#617389');
-      pathElement.setAttribute('stroke-width','2.5');
+      const criticalPathEdge=state.criticalPath&&isCriticalNode(nodeById(edge.from))&&isCriticalNode(nodeById(edge.to));
+      pathElement.setAttribute('stroke',criticalPathEdge?'#d04d32':'#617389');
+      pathElement.setAttribute('stroke-width',criticalPathEdge?'5':'2.5');
       pathElement.setAttribute('stroke-linejoin','round');
       pathElement.setAttribute('stroke-linecap','round');
-      pathElement.setAttribute('marker-end','url(#exportArrow)');
+      pathElement.setAttribute('marker-end',criticalPathEdge?'url(#exportCriticalArrow)':'url(#exportArrow)');
       edgeGroup.appendChild(pathElement);
     }
     svg.appendChild(edgeGroup);
@@ -882,8 +897,9 @@
       nodeBox.setAttribute('width',String(exportWidth));
       nodeBox.setAttribute('height',String(exportHeight));
       nodeBox.setAttribute('fill','#f4ead7');
-      nodeBox.setAttribute('stroke','#5a91ad');
-      nodeBox.setAttribute('stroke-width','2');
+      const criticalPathNode=state.criticalPath&&isCriticalNode(node);
+      nodeBox.setAttribute('stroke',criticalPathNode?'#d04d32':'#5a91ad');
+      nodeBox.setAttribute('stroke-width',criticalPathNode?'4':'2');
       nodeGroup.appendChild(nodeBox);
       function drawLine(lineX1,lineY1,lineX2,lineY2){
         const lineElement=document.createElementNS('http://www.w3.org/2000/svg','line');
@@ -1124,6 +1140,7 @@
   $('toggleInspectorBtn').onclick=()=>{ panelState.inspectorCollapsed=!panelState.inspectorCollapsed; if(!panelState.inspectorCollapsed&&isCompactLayout()) panelState.sidebarCollapsed=true; applyPanelState(panelState); };
   applyPanelState(panelState);
 
+  $('criticalPathToggle').onclick=toggleCriticalPath;
   $('gridToggle').onchange=()=>{pushHistory();state.grid=$('gridToggle').checked;render();}; $('snapToggle').onchange=()=>{pushHistory();state.snap=$('snapToggle').checked;render();}; $('minifyBtn').onclick=()=>{pushHistory();state.minified=!state.minified;render();fitView();};
   $('zoomInBtn').onclick=()=>{state.zoom=Math.min(MAX_ZOOM,state.zoom*1.15);applyTransform()};$('zoomOutBtn').onclick=()=>{state.zoom=Math.max(MIN_ZOOM,state.zoom/1.15);applyTransform()};$('resetZoomBtn').onclick=()=>{state.zoom=1;applyTransform()};
   $('helpBtn').onclick=()=>$('helpPage').classList.add('open');$('closeHelpBtn').onclick=()=>$('helpPage').classList.remove('open');
